@@ -11,6 +11,12 @@ local Window = Library:Window({
     }
 })
 
+if THETOKEN_OFALLTIME == "556" then
+    print("Good token yes good boyy")
+else
+    Library:Unload()
+end
+
 local Watermark = Library:Watermark("This is a watermark LAOLASLDASLDASLLDSALDSL", {"77974153657891", Color3.fromRGB(149, 255, 139)})
 local KeybindList = Library:KeybindList()
 
